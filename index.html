@@ -5,8 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The White Star</title>
 <link rel="canonical" href="https://the-white-star.wolfflow.dev/">
-<meta http-equiv="refresh" content="0; url=https://the-white-star.wolfflow.dev/">
+<noscript><meta http-equiv="refresh" content="0; url=https://the-white-star.wolfflow.dev/"></noscript>
 <style>body{background:#050608;color:#f3f5f8;font:18px system-ui;padding:40px}a{color:inherit}</style>
 </head>
-<body><p>Le site a déménagé : <a href="https://the-white-star.wolfflow.dev/">the-white-star.wolfflow.dev</a></p></body>
+<body><p>Le site a déménagé : <a href="https://the-white-star.wolfflow.dev/">the-white-star.wolfflow.dev</a></p>
+<script>
+(() => {
+  const S = 'wolfflow-redirection', U = 'https://api.github.com/repos/whitestar-hack/me-wolfflow/contents/etat.json?ref=etat&t=', R = 'https://raw.githubusercontent.com/whitestar-hack/me-wolfflow/etat/etat.json?t=';
+  const lit = async () => { for (const [u, h] of [[U, { Accept: 'application/vnd.github.raw+json' }], [R, {}]]) try { const r = await fetch(u + Date.now(), { headers: h, cache: 'no-store', signal: AbortSignal.timeout(2500) }); if (r.ok) return (await r.json())[S] !== false; } catch { } return null; };
+  const pause = () => { if (document.documentElement.dataset.pause) return; document.documentElement.dataset.pause = '1'; document.title = 'En pause'; const b = document.createElement('body'), p = document.createElement('p'); p.textContent = 'Ce site est en pause.'; Object.assign(b.style, { margin: 0, minHeight: '100vh', display: 'grid', placeItems: 'center', background: '#0e1013', color: '#e8eaed', font: '18px system-ui' }); b.append(p); document.body.replaceWith(b); };
+  lit().then(a => a === false ? pause() : location.replace('https://the-white-star.wolfflow.dev/'));
+})();
+</script>
+</body>
 </html>
