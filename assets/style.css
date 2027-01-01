@@ -21,8 +21,8 @@ p { text-wrap: pretty; }
 
 #scene { position: fixed; inset: 0; width: 100%; height: 100lvh; z-index: -1; }
 .large { max-width: 1440px; margin: auto; padding-inline: var(--bord); }
-.saut { position: fixed; left: 16px; top: -80px; z-index: 20; background: #fff; color: #000; padding: 12px 18px; }
-.saut:focus { top: 16px; }
+.saut { opacity: 0; position: fixed; left: 16px; top: -80px; z-index: 20; background: #fff; color: #000; padding: 12px 18px; }
+.saut:focus { top: 16px; opacity: 1; }
 
 /* Boutons : coin coupé, comme les lettres du logo */
 .bouton {
@@ -174,8 +174,11 @@ textarea { resize: vertical; }
 .essai__nom { font-size: min(15cqw, 100cqw / (var(--n, 6) * .78)); line-height: .94; font-weight: 850; font-stretch: 125%; letter-spacing: -.035em; overflow-wrap: anywhere; }
 .essai[data-lettre=classique] .essai__nom { font-family: Georgia, 'Times New Roman', serif; font-weight: 500; }
 .essai[data-lettre=serre] .essai__nom { font-size: min(21cqw, 100cqw / (var(--n, 6) * .52)); font-stretch: 62%; font-weight: 900; line-height: .86; text-transform: uppercase; }
-.essai__bouton { padding: 13px 24px; font-weight: 650; background: var(--vive); color: #1b1408; }
-.essai[data-teinte=sable] .essai__bouton { color: #fff; }
+.essai__bouton { padding: 13px 24px; font-weight: 650; background: var(--vive); color: var(--surbouton, #1b1408); }
+.essai[data-teinte=sable] .essai__bouton { color: var(--surbouton, #fff); }
+.libre { display: flex; flex-wrap: wrap; gap: 12px 26px; }
+.libre label { display: flex; align-items: center; gap: 12px; min-height: 48px; cursor: pointer; }
+.libre input { width: 72px; min-height: 48px; height: 48px; padding: 4px; background: #fff; border-color: #fff; cursor: pointer; }
 
 .adresse { padding: 110px 0 130px; background: var(--violet); }
 .adresse label { display: block; margin: 34px 0 10px; font-weight: 600; }
@@ -216,6 +219,9 @@ textarea { resize: vertical; }
 .preparer .large { display: grid; grid-template-columns: 1fr 1.2fr; gap: 40px clamp(40px, 6vw, 100px); }
 .preparer p { margin-top: 20px; max-width: 24em; color: var(--gris); }
 .prepa { display: grid; gap: 22px; justify-items: start; }
+.prepa .piege { position: absolute; left: -9999px; }
+.prepa .prepa__etat { margin: 0; min-height: 1.6em; max-width: none; color: var(--blanc); font-weight: 600; }
+.bouton:disabled { opacity: .6; cursor: wait; }
 .prepa label { width: 100%; font-weight: 600; }
 .prepa :is(input, select, textarea) { margin-top: 8px; font-weight: 400; }
 

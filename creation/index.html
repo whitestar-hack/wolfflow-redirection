@@ -16,9 +16,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=0d1b263e27">
+<link rel="stylesheet" href="/assets/style.css?v=a08ce6f347">
 <script src="/assets/pause.js?v=e9f188591c" defer></script>
-<script src="/assets/app.js?v=3d006f1e23" type="module"></script>
+<script src="/assets/app.js?v=6c007a21b0" type="module"></script>
 </head>
 <body data-loup="gauche">
 <a class="saut" href="#contenu">Aller au contenu</a>
@@ -43,6 +43,7 @@
           <div class="reglage"><label for="nom-essai">Nom de votre activité</label><input id="nom-essai" type="text" maxlength="26" placeholder="Chez vous" autocomplete="off"></div>
           <div class="reglage"><p id="r-couleur">Couleurs</p><div class="segment" role="group" aria-labelledby="r-couleur"><button type="button" data-couleur="sapin" aria-pressed="true"><i></i>Sapin</button><button type="button" data-couleur="tomate" aria-pressed="false"><i></i>Tomate</button><button type="button" data-couleur="nuit" aria-pressed="false"><i></i>Nuit</button><button type="button" data-couleur="sable" aria-pressed="false"><i></i>Sable</button></div></div>
           <div class="reglage"><p id="r-style">Lettres</p><div class="segment" role="group" aria-labelledby="r-style"><button type="button" data-style="large" aria-pressed="true">Larges</button><button type="button" data-style="classique" aria-pressed="false">Classiques</button><button type="button" data-style="serre" aria-pressed="false">Serrées</button></div></div>
+          <div class="reglage"><p id="r-libre">Ou vos propres couleurs</p><div class="libre" role="group" aria-labelledby="r-libre"><label><input id="libre-fond" type="color" value="#17462f">Fond</label><label><input id="libre-vive" type="color" value="#f2c14b">Bouton</label></div></div>
         </div>
         <div class="essai" data-teinte="sapin" data-lettre="large">
           <div class="essai__nav"><span>Accueil</span><span>La carte</span><span>Nous trouver</span></div>
@@ -65,11 +66,11 @@
   </div>
   <section id="contact" class="contact">
     <div class="large">
-      <h2>Votre projet tient dans un mail</h2>
+      <h2>Votre projet commence par un message</h2>
       <p>Dites ce que vous faites, à quoi servira le site et pour quand vous le voulez.</p>
       <a class="contact__mail" href="mailto:boerio.timothee@wolfflow.dev?subject=Mon%20projet%20de%20site%20web">boerio.timothee<wbr>@wolfflow.dev</a>
       <div class="actions">
-        <a class="bouton" href="/contact/#preparer">Préparer mon mail</a>
+        <a class="bouton" href="/contact/#ecrire">Écrire un message</a>
         <button type="button" class="bouton bouton--contour copier" data-mail="boerio.timothee@wolfflow.dev">Copier l’adresse</button>
       </div>
       <p class="copier__etat" role="status"></p>
