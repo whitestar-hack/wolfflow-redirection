@@ -141,7 +141,10 @@ p { text-wrap: pretty; }
 .prix p, .forfait p { max-width: 27em; }
 .prix strong, .forfait strong { justify-self: end; font-size: clamp(34px, 3.5vw, 54px); font-weight: 800; font-stretch: 118%; line-height: 1; letter-spacing: -.03em; white-space: nowrap; }
 .prix small, .forfait small { font-size: 17px; font-weight: 500; font-stretch: 100%; letter-spacing: 0; }
-.forfait { margin: 14px calc(var(--bord) * -.5) 0; padding: 36px calc(var(--bord) * .5); background: var(--violet); clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 34px 100%, 0 calc(100% - 34px)); }
+.forfaits { margin: 14px calc(var(--bord) * -.5) 0; padding: 10px calc(var(--bord) * .5); background: var(--violet); clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 34px 100%, 0 calc(100% - 34px)); }
+.forfait { padding: 28px 0; }
+.forfait + .forfait { border-top: 1px solid rgb(255 255 255 / .35); }
+.forfait p { color: #fff; }
 
 /* Équipe */
 .equipe { padding: 20px 0 140px; }
