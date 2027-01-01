@@ -192,6 +192,18 @@ textarea { resize: vertical; }
 .liste dt { font-size: clamp(23px, 2vw, 30px); font-weight: 700; font-stretch: 118%; line-height: 1.15; }
 .liste dd { margin: 0; max-width: 34em; color: var(--gris); }
 
+.calcul { display: grid; grid-template-columns: 1.1fr 1fr; gap: 30px 60px; align-items: end; margin-bottom: 70px; }
+.calcul p { margin-top: 18px; max-width: 27em; color: var(--gris); }
+.calcul label { display: block; margin: 34px 0 8px; font-size: 20px; font-weight: 650; }
+.calcul input { min-height: 44px; padding: 0; border: 0; background: none; accent-color: #9a5cff; cursor: pointer; }
+.calcul input { appearance: none; -webkit-appearance: none; }
+.calcul input::-webkit-slider-runnable-track { height: 8px; background: #4a3470; }
+.calcul input::-moz-range-track { height: 8px; background: #4a3470; }
+.calcul input::-webkit-slider-thumb { -webkit-appearance: none; width: 34px; height: 34px; margin-top: -13px; border-radius: 50%; background: var(--blanc); border: 8px solid var(--violet); }
+.calcul input::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: var(--blanc); border: 8px solid var(--violet); }
+.calcul .calcul__prix { margin: 0; max-width: none; text-align: right; }
+.calcul__prix strong { display: block; font-size: clamp(64px, 9vw, 142px); font-weight: 850; font-stretch: 112%; line-height: .95; letter-spacing: -.045em; color: var(--blanc); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.calcul__prix span { display: block; margin-top: 12px; font-size: 20px; }
 .tarifs__suite { margin: 90px 0 36px; }
 .questions { padding: 0 0 130px; }
 .questions .large { display: grid; grid-template-columns: 1fr 1.3fr; gap: 36px 60px; }
@@ -261,8 +273,14 @@ textarea { resize: vertical; }
   .menu { display: block; }
   .menu summary { display: grid; place-items: center; min-height: 46px; padding: 0 20px; list-style: none; cursor: pointer; font-weight: 650; color: var(--noir); background: var(--blanc); }
   .menu summary::-webkit-details-marker { display: none; }
-  .menu nav { position: absolute; inset: 100% 0 auto; display: grid; padding: 8px var(--bord) 26px; background: var(--noir); border-bottom: 3px solid var(--violet); }
-  .menu nav a { padding: 13px 0; font-size: 26px; font-weight: 700; font-stretch: 118%; line-height: 1.2; text-decoration: none; }
+  .menu summary { min-width: 104px; }
+  .menu summary::before { content: 'Menu'; }
+  .menu[open] summary::before { content: 'Fermer'; }
+  .tete:has(.menu[open]) { background: var(--noir); }
+  html:has(.menu[open]) { overflow: hidden; }
+  .menu nav { position: fixed; inset: 66px 0 0; display: flex; flex-direction: column; padding: 12px var(--bord) 30px; overflow-y: auto; background: var(--noir); }
+  .menu nav a { padding: 17px 0; border-top: 1px solid rgb(201 168 255 / .28); font-size: clamp(25px, 7.4vw, 40px); font-weight: 750; font-stretch: 122%; line-height: 1.15; letter-spacing: -.02em; text-decoration: none; }
+  .menu nav a:first-child { border-top: 0; }
   .menu nav [aria-current=page] { color: var(--clair); }
   .hero:has(.hero__etoile) { flex-direction: column-reverse; justify-content: flex-start; align-items: stretch; gap: 32px; padding-top: 90px; }
   .hero__etoile { width: min(68vw, 34svh); margin: 0 auto; }
@@ -272,6 +290,8 @@ textarea { resize: vertical; }
   .adresse, .liste, .preparer { padding-block: 84px; }
   .liste dl { margin-top: 36px; }
   .tarifs__suite { margin-top: 64px; }
+  .calcul { grid-template-columns: minmax(0, 1fr); margin-bottom: 44px; }
+  .calcul .calcul__prix { text-align: left; }
   .questions { padding-bottom: 90px; }
   .prepa .bouton { width: 100%; }
   .pied { flex-direction: column; align-items: flex-start; gap: 4px; }

@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tarifs : sites web et maintenance | Wolfflow</title>
-<meta name="description" content="Sites web dès 700 € et maintenance dès 29 € par mois. Le montant exact est écrit dans votre proposition avant de commencer.">
+<meta name="description" content="Sites web dès 700 €, page supplémentaire à 100 € et maintenance à 29 € par mois. Le montant exact est écrit dans votre proposition avant de commencer.">
 <link rel="canonical" href="https://wolfflow.dev/tarifs/">
 <meta name="theme-color" content="#07040d">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Tarifs : sites web et maintenance | Wolfflow">
-<meta property="og:description" content="Sites web dès 700 € et maintenance dès 29 € par mois. Le montant exact est écrit dans votre proposition avant de commencer.">
+<meta property="og:description" content="Sites web dès 700 €, page supplémentaire à 100 € et maintenance à 29 € par mois. Le montant exact est écrit dans votre proposition avant de commencer.">
 <meta property="og:url" content="https://wolfflow.dev/tarifs/">
 <meta property="og:image" content="https://wolfflow.dev/assets/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css">
-<script src="/assets/pause.js" defer></script>
-<script src="/assets/app.js" type="module"></script>
+<link rel="stylesheet" href="/assets/style.css?v=0d1b263e27">
+<script src="/assets/pause.js?v=e9f188591c" defer></script>
+<script src="/assets/app.js?v=3d006f1e23" type="module"></script>
 </head>
 <body data-loup="entier">
 <a class="saut" href="#contenu">Aller au contenu</a>
@@ -27,37 +27,42 @@
 <header class="tete">
   <a class="tete__logo" href="/" aria-label="Wolfflow, accueil"><img src="/assets/logo.svg" alt="" width="2270" height="592"></a>
   <nav class="tete__nav" aria-label="Menu"><a class="tete__lien" href="/creation/">Création</a><a class="tete__lien" href="/hebergement/">Hébergement</a><a class="tete__lien" href="/tarifs/" aria-current=page>Tarifs</a><a class="tete__lien" href="/equipe/">Équipe</a><a class="bouton bouton--petit" href="/contact/">Contact</a></nav>
-  <details class="menu"><summary>Menu</summary><nav aria-label="Menu du téléphone"><a href="/">Accueil</a><a href="/creation/">Création</a><a href="/hebergement/">Hébergement</a><a href="/tarifs/" aria-current=page>Tarifs</a><a href="/equipe/">Équipe</a><a href="/contact/">Contact</a></nav></details>
+  <details class="menu"><summary></summary><nav aria-label="Menu du téléphone"><a href="/">Accueil</a><a href="/creation/">Création</a><a href="/hebergement/">Hébergement</a><a href="/tarifs/" aria-current=page>Tarifs</a><a href="/equipe/">Équipe</a><a href="/contact/">Contact</a></nav></details>
 </header>
 
 <main id="contenu">
   <section class="hero">
-    <div class="hero__texte"><h1>Sites web dès 700&nbsp;€, maintenance dès 29&nbsp;€ par mois</h1><p>Vous recevez un prix écrit avant de commencer, avec le contenu exact de votre site.</p><div class="actions"><a class="bouton" href="#tarifs">Comparer les formules</a><a class="bouton bouton--contour" href="/contact/">Demander un prix</a></div></div>
+    <div class="hero__texte"><h1>Sites web dès 700&nbsp;€, maintenance à 29&nbsp;€ par mois</h1><p>Vous recevez un prix écrit avant de commencer, avec le contenu exact de votre site.</p><div class="actions"><a class="bouton" href="#tarifs">Calculer mon prix</a><a class="bouton bouton--contour" href="/contact/">Demander un prix</a></div></div>
     <img class="hero__secours" src="/assets/loup.svg" alt="" width="592" height="592">
   </section>
   <div id="plein">
     <section id="tarifs" class="tarifs">
       <div class="large">
-        <div class="tarifs__tete">
-          <h2>Trois formules de création</h2>
-          <p>Ce sont des prix de départ. Le montant exact est écrit dans votre proposition, avant de commencer.</p>
+        <div class="calcul">
+          <div>
+            <h2>Le prix de votre site</h2>
+            <p>700&nbsp;€ pour un site de 1 à 3 pages, puis 100&nbsp;€ par page supplémentaire.</p>
+            <label for="nb-pages">Nombre de pages : <output id="nb-vu" for="nb-pages">3</output></label>
+            <input id="nb-pages" type="range" min="1" max="12" value="3">
+          </div>
+          <p class="calcul__prix" aria-live="polite"><strong id="prix-vu">700&nbsp;€</strong><span id="detail-vu">3 pages comprises</span></p>
         </div>
         <ul class="prix">
-          <li><h3>Essentiel</h3><p>Site de 1 à 3 pages adapté au téléphone, avec vos coordonnées, vos horaires, un plan d’accès et un formulaire ou un lien de réservation.</p><strong><small>dès</small> 700&nbsp;€</strong></li>
-          <li><h3>Professionnel</h3><p>Site de 4 à 6 pages avec un design personnalisé, une galerie, votre menu ou vos prestations, et le référencement local de base.</p><strong><small>dès</small> 1&nbsp;000&nbsp;€</strong></li>
-          <li><h3>Avancé</h3><p>Pages supplémentaires, plusieurs langues, fonctions spécifiques ou connexion à d’autres outils.</p><strong><small>dès</small> 1&nbsp;600&nbsp;€</strong></li>
+          <li><h3>Compris dans le prix</h3><p>Un design personnalisé, la version téléphone, vos coordonnées, vos horaires, un plan d’accès et un formulaire ou un lien de réservation.</p><strong>700&nbsp;€</strong></li>
+          <li><h3>Page supplémentaire</h3><p>À partir de la quatrième page : galerie, menu, prestations ou autre contenu.</p><strong>+&nbsp;100&nbsp;€</strong></li>
+          <li><h3>Fonction spécifique</h3><p>Plusieurs langues, commande en ligne ou connexion à d’autres outils.</p><strong>Sur devis</strong></li>
         </ul>
-        <h2 id="maintenance" class="tarifs__suite">Deux formules de maintenance</h2>
+        <h2 id="maintenance" class="tarifs__suite">Une fois le site en ligne</h2>
         <div class="forfaits">
           <div class="forfait">
-            <h3>Maintenance Base</h3>
-            <p>Hébergement, mises à jour techniques, surveillance du site et petites modifications.</p>
-            <strong><small>dès</small> 29&nbsp;€ <small>par mois</small></strong>
+            <h3>Maintenance</h3>
+            <p>Hébergement, mises à jour techniques et surveillance du site.</p>
+            <strong>29&nbsp;€ <small>par mois</small></strong>
           </div>
           <div class="forfait">
-            <h3>Maintenance Plus</h3>
-            <p>La formule Base, avec des modifications chaque mois, un rapport et un délai de réponse convenu.</p>
-            <strong><small>dès</small> 59&nbsp;€ <small>par mois</small></strong>
+            <h3>Modification</h3>
+            <p>Un texte, une photo, un prix ou un horaire à changer. Vous payez seulement quand vous en avez besoin.</p>
+            <strong><small>dès</small> 30&nbsp;€</strong>
           </div>
         </div>
       </div>
@@ -66,10 +71,10 @@
       <div class="large">
         <h2>Questions sur les prix</h2>
         <div>
-          <details><summary>Pourquoi « dès » ?</summary><p>Le prix dépend du nombre de pages, des textes et des photos à préparer, et des fonctions demandées. Le montant exact est écrit dans votre proposition.</p></details>
+          <details><summary>Pourquoi « dès 30 € » pour une modification ?</summary><p>Une petite modification coûte 30&nbsp;€. Si la demande est plus longue, vous recevez le prix avant de commencer.</p></details>
           <details><summary>Combien de retouches sont comprises ?</summary><p>Le nombre de retouches est fixé dans la proposition, avec le délai et la liste des pages.</p></details>
           <details><summary>Que faut-il fournir ?</summary><p>Votre logo si vous en avez un, vos textes, vos horaires, vos prix et des photos que vous avez le droit d’utiliser.</p></details>
-          <details><summary>Le site sera-t-il premier sur Google ?</summary><p>Personne ne peut le garantir. Le site est construit pour que Google le lise bien, avec le référencement local de base dès la formule Professionnel.</p></details>
+          <details><summary>Le site sera-t-il premier sur Google ?</summary><p>Personne ne peut le garantir. Le site est construit pour que Google le lise bien.</p></details>
         </div>
       </div>
     </section>
