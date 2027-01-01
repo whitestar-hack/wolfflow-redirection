@@ -271,7 +271,7 @@ textarea { resize: vertical; }
 @media (max-width: 1000px) {
   .hero:has(.cartes) { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 34px; padding-top: 100px; }
   .cartes { margin: 0; justify-content: flex-start; }
-  .hero:has(.cartes) .hero__texte { order: -1; }
+  .sans-gl .hero:has(.cartes) { flex-direction: column; padding-top: 100px; }
   .hero .carte__bas .bouton { flex: 0 0 auto; }
 
   body { font-size: 17px; }
