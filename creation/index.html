@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Création de sites web | Wolfflow</title>
+<meta name="description" content="Site vitrine, portfolio ou refonte : Wolfflow dessine et code votre site, adapté au téléphone, avec vos couleurs et vos textes.">
+<link rel="canonical" href="https://wolfflow.dev/creation/">
+<meta name="theme-color" content="#07040d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Création de sites web | Wolfflow">
+<meta property="og:description" content="Site vitrine, portfolio ou refonte : Wolfflow dessine et code votre site, adapté au téléphone, avec vos couleurs et vos textes.">
+<meta property="og:url" content="https://wolfflow.dev/creation/">
+<meta property="og:image" content="https://wolfflow.dev/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/pause.js" defer></script>
+<script src="/assets/app.js" type="module"></script>
+</head>
+<body data-loup="gauche">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<header class="tete">
+  <a class="tete__logo" href="/" aria-label="Wolfflow, accueil"><img src="/assets/logo.svg" alt="" width="2270" height="592"></a>
+  <nav class="tete__nav" aria-label="Menu"><a class="tete__lien" href="/creation/" aria-current=page>Création</a><a class="tete__lien" href="/hebergement/">Hébergement</a><a class="tete__lien" href="/tarifs/">Tarifs</a><a class="tete__lien" href="/equipe/">Équipe</a><a class="bouton bouton--petit" href="/contact/">Contact</a></nav>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Menu du téléphone"><a href="/">Accueil</a><a href="/creation/" aria-current=page>Création</a><a href="/hebergement/">Hébergement</a><a href="/tarifs/">Tarifs</a><a href="/equipe/">Équipe</a><a href="/contact/">Contact</a></nav></details>
+</header>
+
+<main id="contenu">
+  <section class="hero">
+    <div class="hero__texte"><h1>Création de sites web pour votre activité</h1><p>Site vitrine, portfolio ou refonte : chaque site est dessiné pour vous et vérifié sur téléphone avant la mise en ligne.</p><div class="actions"><a class="bouton" href="#atelier">Essayer un style</a><a class="bouton bouton--contour" href="/tarifs/">Voir les tarifs</a></div></div>
+    <img class="hero__secours" src="/assets/loup.svg" alt="" width="592" height="592">
+  </section>
+  <div id="plein">
+    <section id="atelier" class="atelier">
+      <div class="large">
+        <div class="atelier__reglages">
+          <h2>Essayez votre style</h2>
+          <div class="reglage"><label for="nom-essai">Nom de votre activité</label><input id="nom-essai" type="text" maxlength="26" placeholder="Chez vous" autocomplete="off"></div>
+          <div class="reglage"><p id="r-couleur">Couleurs</p><div class="segment" role="group" aria-labelledby="r-couleur"><button type="button" data-couleur="sapin" aria-pressed="true"><i></i>Sapin</button><button type="button" data-couleur="tomate" aria-pressed="false"><i></i>Tomate</button><button type="button" data-couleur="nuit" aria-pressed="false"><i></i>Nuit</button><button type="button" data-couleur="sable" aria-pressed="false"><i></i>Sable</button></div></div>
+          <div class="reglage"><p id="r-style">Lettres</p><div class="segment" role="group" aria-labelledby="r-style"><button type="button" data-style="large" aria-pressed="true">Larges</button><button type="button" data-style="classique" aria-pressed="false">Classiques</button><button type="button" data-style="serre" aria-pressed="false">Serrées</button></div></div>
+        </div>
+        <div class="essai" data-teinte="sapin" data-lettre="large">
+          <div class="essai__nav"><span>Accueil</span><span>La carte</span><span>Nous trouver</span></div>
+          <p class="essai__nom" aria-live="polite">Chez vous</p>
+          <div class="essai__bas"><span class="essai__bouton">Réserver</span><span>Ouvert du mardi au samedi</span></div>
+        </div>
+      </div>
+    </section>
+    <section id="etapes" class="etapes">
+      <div class="large">
+        <h2>De votre message à la mise en ligne</h2>
+        <ol>
+          <li><h3>Vous écrivez</h3><p>Votre activité, ce que le site doit faire, et les sites que vous aimez.</p></li>
+          <li><h3>Vous voyez un prix</h3><p>Une proposition écrite avec le contenu et le coût, avant de commencer.</p></li>
+          <li><h3>Le site prend forme</h3><p>Vous testez une version privée sur votre téléphone et demandez vos retouches.</p></li>
+          <li><h3>Il est en ligne</h3><p>Le domaine est relié, la connexion est sécurisée, et le site s’ouvre partout.</p></li>
+        </ol>
+      </div>
+    </section>
+  </div>
+  <section id="contact" class="contact">
+    <div class="large">
+      <h2>Votre projet tient dans un mail</h2>
+      <p>Dites ce que vous faites, à quoi servira le site et pour quand vous le voulez.</p>
+      <a class="contact__mail" href="mailto:boerio.timothee@wolfflow.dev?subject=Mon%20projet%20de%20site%20web">boerio.timothee<wbr>@wolfflow.dev</a>
+      <div class="actions">
+        <a class="bouton" href="/contact/#preparer">Préparer mon mail</a>
+        <button type="button" class="bouton bouton--contour copier" data-mail="boerio.timothee@wolfflow.dev">Copier l’adresse</button>
+      </div>
+      <p class="copier__etat" role="status"></p>
+    </div>
+    <footer class="pied"><span>© 2027 Wolfflow</span><nav aria-label="Pages"><a href="/creation/">Création</a><a href="/hebergement/">Hébergement</a><a href="/tarifs/">Tarifs</a><a href="/equipe/">Équipe</a><a href="/contact/">Contact</a></nav></footer>
+  </section>
+</main>
+</body>
+</html>
