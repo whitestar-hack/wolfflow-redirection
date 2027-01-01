@@ -2,26 +2,148 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The White Star</title>
-<link rel="canonical" href="https://the-white-star.wolfflow.dev/">
-<noscript><meta http-equiv="refresh" content="0; url=https://the-white-star.wolfflow.dev/"></noscript>
-<style>body{background:#050608;color:#f3f5f8;font:18px system-ui;padding:40px}a{color:inherit}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wolfflow : création et hébergement de sites web</title>
+<meta name="description" content="Wolfflow dessine votre site web, le met en ligne et s’occupe de son hébergement. Un seul contact, du premier message à la mise en ligne.">
+<link rel="canonical" href="https://wolfflow.dev/">
+<meta name="theme-color" content="#07040d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Wolfflow : création et hébergement de sites web">
+<meta property="og:description" content="Votre site dessiné, mis en ligne et hébergé, avec un seul contact.">
+<meta property="og:url" content="https://wolfflow.dev/">
+<meta property="og:image" content="https://wolfflow.dev/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/pause.js" defer></script>
+<script src="/assets/app.js" type="module"></script>
 </head>
-<body><p>Le site a déménagé : <a href="https://the-white-star.wolfflow.dev/">the-white-star.wolfflow.dev</a></p>
-<script>
-(() => {
-  const S = 'wolfflow-redirection', U = 'https://api.github.com/repos/whitestar-hack/me-wolfflow/contents/etat.json?ref=etat&t=', R = 'https://raw.githubusercontent.com/whitestar-hack/me-wolfflow/etat/etat.json?t=';
-  const T = 'https://ntfy.sh/wf-etat-9b7e54c8db0814b10e72', K = 'MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEsv72mVz2hx3Xw/ZfQGplGAThLk3S13vM18seYH6xOXooUlWcnMkQ0oKFXaI49c7mPqzMmHILAvdfEtpRKsqCMA==', oct = x => Uint8Array.from(atob(x), c => c.charCodeAt(0));
-  let cle, dernier = 0;
-  const ouvre = async x => { try { const { m, g } = JSON.parse(x); cle ??= await crypto.subtle.importKey('spki', oct(K), { name: 'ECDSA', namedCurve: 'P-256' }, false, ['verify']); if (!await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, cle, oct(g), new TextEncoder().encode(m))) return null; const v = JSON.parse(m); if (v.t < dernier) return null; dernier = v.t; return v.s[S] !== false; } catch { return null; } };
-  const lit = async () => {
-    try { const r = await fetch(T + '/json?poll=1&since=12h', { cache: 'no-store', signal: AbortSignal.timeout(2500) }); let a = null; for (const l of (await r.text()).trim().split('\n')) { const v = await ouvre(JSON.parse(l).message); if (v !== null) a = v; } if (a !== null) return a; } catch { }
-    for (const [u, h] of [[U, { Accept: 'application/vnd.github.raw+json' }], [R, {}]]) try { const r = await fetch(u + Date.now(), { headers: h, cache: 'no-store', signal: AbortSignal.timeout(2500) }); if (r.ok) return (await r.json())[S] !== false; } catch { } return null;
-  };
-  const pause = () => { if (document.documentElement.dataset.pause) return; document.documentElement.dataset.pause = '1'; document.title = 'En pause'; const b = document.createElement('body'), p = document.createElement('p'); p.textContent = 'Ce site est en pause.'; Object.assign(b.style, { margin: 0, minHeight: '100vh', display: 'grid', placeItems: 'center', background: '#0e1013', color: '#e8eaed', font: '18px system-ui' }); b.append(p); document.body.replaceWith(b); };
-  lit().then(a => a === false ? pause() : location.replace('https://the-white-star.wolfflow.dev/'));
-})();
-</script>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<header class="tete">
+  <a class="tete__logo" href="/" aria-label="Wolfflow, accueil"><img src="/assets/logo.svg" alt="" width="2270" height="592"></a>
+  <nav aria-label="Menu">
+    <a class="tete__lien" href="#metiers">Services</a>
+    <a class="tete__lien" href="#demo">Démo</a>
+    <a class="tete__lien" href="#etapes">Étapes</a>
+    <a class="bouton bouton--petit" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="contenu">
+  <section class="hero">
+    <div class="hero__texte">
+      <h1>Création et hébergement de sites web</h1>
+      <p>Wolfflow dessine votre site, le met en ligne et s’occupe de la technique. Vous gardez le même contact du début à la fin.</p>
+      <div class="actions">
+        <a class="bouton" href="mailto:boerio.timothee@wolfflow.dev?subject=Mon%20projet%20de%20site%20web">Écrire à Wolfflow</a>
+        <a class="bouton bouton--contour" href="#demo">Essayer la démo</a>
+      </div>
+    </div>
+    <img class="hero__secours" src="/assets/loup.svg" alt="" width="592" height="592">
+  </section>
+
+  <section id="metiers" class="metiers">
+    <div class="metiers__cadre">
+      <h2>Deux F,<br>deux métiers</h2>
+      <div class="metier">
+        <h3>Création</h3>
+        <p>Le design, les pages et la version téléphone, pensés pour votre activité.</p>
+        <ul><li>Site vitrine ou portfolio</li><li>Refonte d’un site existant</li><li>Animations et 3D, comme ici</li></ul>
+      </div>
+      <div class="metier metier--droite">
+        <h3>Hébergement</h3>
+        <p>Votre site en ligne à votre adresse, sans rien installer chez vous.</p>
+        <ul><li>Nom de domaine</li><li>Connexion sécurisée HTTPS</li><li>Adresse mail à votre nom</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <div id="plein">
+    <section id="demo" class="demo">
+      <div class="large">
+        <div class="demo__tete">
+          <h2>Trois activités, trois sites</h2>
+          <p>Choisissez une activité et le site change. Ces trois marques sont inventées pour la démo.</p>
+        </div>
+        <div class="demo__choix">
+          <div class="segment" role="group" aria-label="Activité">
+            <button type="button" data-site="pain" aria-pressed="true">Boulangerie</button>
+            <button type="button" data-site="sport" aria-pressed="false">Salle de sport</button>
+            <button type="button" data-site="groupe" aria-pressed="false">Groupe de musique</button>
+          </div>
+          <div class="segment segment--taille" role="group" aria-label="Taille de l’écran">
+            <button type="button" data-taille="pc" aria-pressed="true">Ordinateur</button>
+            <button type="button" data-taille="tel" aria-pressed="false">Téléphone</button>
+          </div>
+        </div>
+        <div class="ecran">
+          <div class="ecran__barre"><span class="ecran__url">fournil-des-tilleuls</span></div>
+          <div class="ecran__page">
+            <article class="mini pain" id="mini-pain">
+              <div class="mini__nav"><b>Fournil des Tilleuls</b><span>Pains</span><span>Gâteaux</span><span>Horaires</span></div>
+              <p class="pain__titre">Le pain sort du four à 7&nbsp;h</p>
+              <svg class="pain__miche" viewBox="0 0 600 340" aria-hidden="true"><defs><radialGradient id="mie" cx=".42" cy=".25" r=".85"><stop offset="0" stop-color="#e9a95a"/><stop offset=".55" stop-color="#b8692a"/><stop offset="1" stop-color="#6e3413"/></radialGradient></defs><path fill="url(#mie)" d="M20 250C10 110 150 20 310 22S600 120 582 246c-6 62-110 78-280 78S26 322 20 250Z"/><g fill="#f6dcae"><path d="M150 84c60 30 84 92 78 176-34-50-76-104-112-142-8-16 12-40 34-34Z"/><path d="M276 52c56 40 76 110 62 206-28-60-62-122-96-166-6-20 12-46 34-40Z"/><path d="M402 64c48 42 62 104 44 182-22-54-50-106-78-146-4-20 14-42 34-36Z"/></g></svg>
+              <ul class="pain__liste"><li><b>Tourte de seigle</b>levain maison</li><li><b>Baguette</b>farine d’Alsace</li><li><b>Kougelhopf</b>le dimanche</li></ul>
+            </article>
+            <article class="mini sport" id="mini-sport" hidden>
+              <div class="mini__nav"><b>GRANIT</b><span>Cours</span><span>Tarifs</span><span>Accès</span></div>
+              <p class="sport__titre">Soulève<br>plus lourd</p>
+              <svg class="sport__barre" viewBox="0 0 800 260" aria-hidden="true"><rect x="0" y="122" width="800" height="16" fill="#8b9196"/><g><rect x="96" y="10" width="44" height="240" rx="10" fill="#a4aaa8"/><rect x="146" y="34" width="36" height="192" rx="9" fill="#ff4a1c"/><rect x="188" y="66" width="26" height="128" rx="8" fill="#a4aaa8"/><rect x="586" y="66" width="26" height="128" rx="8" fill="#a4aaa8"/><rect x="618" y="34" width="36" height="192" rx="9" fill="#ff4a1c"/><rect x="660" y="10" width="44" height="240" rx="10" fill="#a4aaa8"/></g></svg>
+              <ul class="sport__cours"><li><b>18:00</b>Force</li><li><b>19:15</b>Cardio</li><li><b>20:30</b>Mobilité</li></ul>
+            </article>
+            <article class="mini groupe" id="mini-groupe" hidden>
+              <div class="groupe__soleil" aria-hidden="true"></div>
+              <div class="mini__nav"><b>Les Nuits claires</b><span>Dates</span><span>Écouter</span></div>
+              <p class="groupe__titre">Les Nuits claires</p>
+              <ul class="groupe__dates"><li><b>14 mars</b>Strasbourg</li><li><b>21 mars</b>Colmar</li><li><b>3 avril</b>Nancy</li></ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="etapes" class="etapes">
+      <div class="large">
+        <h2>De votre message à la mise en ligne</h2>
+        <ol>
+          <li><h3>Vous écrivez</h3><p>Votre activité, ce que le site doit faire, et les sites que vous aimez.</p></li>
+          <li><h3>Vous voyez un prix</h3><p>Une proposition écrite avec le contenu et le coût, avant de commencer.</p></li>
+          <li><h3>Le site prend forme</h3><p>Vous testez une version privée sur votre téléphone et demandez vos retouches.</p></li>
+          <li><h3>Il est en ligne</h3><p>Le domaine est relié, la connexion est sécurisée, et le site s’ouvre partout.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="travail">
+      <div class="large">
+        <div class="travail__texte">
+          <h2>The White Star, déjà en ligne</h2>
+          <p>Un site personnel construit autour d’une étoile animée qui suit la page. Conçu et mis en ligne par Wolfflow.</p>
+          <a class="bouton bouton--contour" href="https://the-white-star.wolfflow.dev/">Voir The White Star</a>
+        </div>
+        <a class="travail__image" href="https://the-white-star.wolfflow.dev/" tabindex="-1" aria-hidden="true"><img src="/assets/the-white-star.jpg" alt="" width="1280" height="800" loading="lazy"></a>
+      </div>
+    </section>
+  </div>
+
+  <section id="contact" class="contact">
+    <div class="large">
+      <h2>Votre projet tient dans un mail</h2>
+      <p>Dites ce que vous faites, à quoi servira le site et pour quand vous le voulez.</p>
+      <a class="contact__mail" href="mailto:boerio.timothee@wolfflow.dev?subject=Mon%20projet%20de%20site%20web">boerio.timothee<wbr>@wolfflow.dev</a>
+      <div class="actions">
+        <a class="bouton" href="mailto:boerio.timothee@wolfflow.dev?subject=Mon%20projet%20de%20site%20web&amp;body=Bonjour%2C%0A%0AMon%20activit%C3%A9%20%3A%20%0ACe%20que%20le%20site%20doit%20faire%20%3A%20%0APour%20quand%20%3A%20%0A">Écrire à Wolfflow</a>
+        <button type="button" class="bouton bouton--contour copier" data-mail="boerio.timothee@wolfflow.dev">Copier l’adresse</button>
+      </div>
+      <p class="copier__etat" role="status"></p>
+    </div>
+    <footer class="pied"><span>© 2027 Wolfflow</span><a href="#contenu">Revenir en haut</a></footer>
+  </section>
+</main>
 </body>
 </html>

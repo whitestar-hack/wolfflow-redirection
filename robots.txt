@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wolfflow.dev/sitemap.xml
